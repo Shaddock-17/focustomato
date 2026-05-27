@@ -1,0 +1,36 @@
+name: pomodoro_app
+description: FocusTomato - A Pomodoro timer app with iOS-style design.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.1
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.3
+  path: ^1.8.3
+  flutter_local_notifications: ^18.0.1
+  fl_chart: ^0.69.0
+  intl: 0.20.2
+  sqflite_common_ffi_web: ^1.1.1
+  sqlite3_flutter_libs: ^0.6.0+eol
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: system
+
+flutter:
+  uses-material-design: true

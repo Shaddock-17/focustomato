@@ -1,0 +1,9 @@
+<!--
+  微信小程序 WebView 壳
+  将 Flutter Web 版部署到 HTTPS 域名后，替换下方的 src 地址
+  开发调试时可在微信开发者工具中勾选「不校验合法域名」
+-->
+<web-view
+  src="{{webUrl}}"
+  bindmessage="onMessage"
+/>
